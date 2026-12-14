@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tensorust-llm-cost-audit": {
+      "url": "https://spend.tensorust.com/mcp"
+    }
+  }
+}

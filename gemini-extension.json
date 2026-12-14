@@ -1,0 +1,10 @@
+{
+  "name": "tensorust-llm-cost-audit",
+  "version": "1.0.0",
+  "description": "Monthly LLM bill estimate and AI spend audit",
+  "mcpServers": {
+    "tensorust-llm-cost-audit": {
+      "httpUrl": "https://spend.tensorust.com/mcp"
+    }
+  }
+}

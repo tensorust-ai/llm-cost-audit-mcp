@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tensorust-llm-cost-audit",
+  "displayName": "LLM Cost Audit by Tensorust",
+  "description": "Monthly LLM bill estimate and AI spend audit. Remote MCP server, free previews, keyed full access.",
+  "version": "1.0.0",
+  "logo": "logo.png",
+  "author": {
+    "name": "Tensorust LLC",
+    "url": "https://tensorust.com"
+  },
+  "homepage": "https://spend.tensorust.com/checkout?plan=team&interval=month&channel=antigravity",
+  "repository": "https://github.com/tensorust-ai/llm-cost-audit-mcp",
+  "license": "MIT",
+  "keywords": [
+    "llm",
+    "cost",
+    "finops",
+    "openai",
+    "anthropic",
+    "budget",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "What will 100k calls a month on gpt-4o cost?",
+    "How much would switching to gpt-4o-mini save?",
+    "Audit this OpenAI usage export"
+  ]
+}
